@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <header class="bg-[url('/public/banner-bg.jpeg')] bg-cover bg-center">
+
+      <nav class="flex items-center justify-between  bg-[#055fbad7] px-[3rem] py-[1rem] rounded-b-[2rem] ">
+        <div>
+          <img class="max-w-[8rem]" src="/public/logo.png" alt="logo">
+        </div>
+        
+        <div class="flex items-center text-white max-sm:hidden max-md:hidden">
+          <ul class="flex px-[2rem]">
+            <li class="px-3"><a href="#">Home</a></li>
+            <li class="px-3"><a href="#">Our Shop</a></li>
+            <li class="px-3"><a href="#">Product Details</a></li>
+            <li class="px-3"><a href="#">Contact Us</a></li>
+          </ul>
+          <div class="bg-[#EE626B] px-[.8rem] py-[.5rem] rounded-[2rem]">
+            <a href="#">Sign in</a>
+          </div>
+        </div>
+        <!-- The humberger menu -->
+        <button id="mobile-menu" class="max-sm:hidden sm:hidden">
+          <img src="public/menu-removebg-preview.png" alt="Menu" class="h-6 w-6">
+        </button>
+        
+        <ul id="menu" class="bg-[#ffffff] w-[80%] h-[200px] absolute top-[5rem] right-[3.5rem] items-center flex justify-center flex-col border-b border-b-[#c9c8c8] rounded-b-2xl max-md:hidden lg:hidden">
+          <li class="px-3 py-2 text-center border-b border-b-[#c9c8c8] w-full"><a href="#">Home</a></li>
+          <li class="px-3 py-2 text-center border-b border-b-[#c9c8c8] w-full"><a href="#">Our Shop</a></li>
+          <li class="px-3 py-2 text-center border-b border-b-[#c9c8c8] w-full"><a href="#">Product Details</a></li>
+          <li class="px-3 py-2 text-center border-b border-b-[#c9c8c8] w-full"><a href="#">Contact Us</a></li>
+          <li class="px-3 py-2 text-center w-full"><a href="#">Sign Up</a></li>
+        </ul>
+        
+        <script>
+          const mobileMenu = document.getElementById("mobile-menu");
+          const menu = document.getElementById("menu");
+          
+          mobileMenu.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+          })
+          </script>
+    </nav>
+    
+    `
+    </header>
+    </body>
+</html>
