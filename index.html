@@ -8,14 +8,14 @@
     <link rel="stylesheet" href="/src/style.css">
   </head>
   <body>
-    <header class="bg-[url('/public/banner-bg.jpeg')] bg-cover bg-center">
+    <header class="bg-[url('/public/banner-bg.jpeg')] bg-cover bg-center h-[100vh]">
 
-      <nav class="flex items-center justify-between  bg-[#055fbad7] px-[3rem] py-[1rem] rounded-b-[2rem] ">
+      <nav class="flex items-center justify-between px-[3rem] py-[1rem] rounded-b-[2rem] ">
         <div>
           <img class="max-w-[8rem]" src="/public/logo.png" alt="logo">
         </div>
         
-        <div class="flex items-center text-white max-sm:hidden max-md:hidden">
+        <div class="flex items-center text-white">
           <ul class="flex px-[2rem]">
             <li class="px-3"><a href="#">Home</a></li>
             <li class="px-3"><a href="#">Our Shop</a></li>
@@ -27,7 +27,7 @@
           </div>
         </div>
         <!-- The humberger menu -->
-        <button id="mobile-menu" class="max-sm:hidden sm:hidden">
+        <!-- <button id="mobile-menu" class="max-sm:hidden sm:hidden">
           <img src="public/menu-removebg-preview.png" alt="Menu" class="h-6 w-6">
         </button>
         
@@ -46,10 +46,30 @@
           mobileMenu.addEventListener('click', () => {
             menu.classList.toggle('hidden');
           })
-          </script>
+          </script> -->
     </nav>
-    
-    `
+
+    <section class="grid grid-cols-5 px-[3rem] mt-[5rem]">
+      <div class="pl-[3rem] pr-[1rem] pt-[3rem] col-span-3 ">
+        <h3 class="text-3xl text-white mb-4">WELCOME TO LUGX</h3>
+        <h1 class="text-5xl text-white font-bold mb-4">BEST <span class="decoration-red-400 underline">GAMING</span> SITE EVER!</h1>
+        <p class="w-[42rem] font-medium text-white mt-[4rem]">LUGX Gaming is free Bootstrap 5 HTML CSS website template for your gaming websites. You can download and use this layout for commercial purposes. Please tell your friends about TemplateMo.</p>
+        
+        <!-- <div class="bg-amber-50 flex">
+          <h1>Type Something</h1>
+          <button class="bg-amber-100">Search</button>
+        </div> -->
+        <div class="bg-amber-50 mt-[7rem] flex justify-between items-center pl-4 rounded-4xl w-[50%] text-gray-500">Type Something<button class="bg-red-400 py-[.8rem] px-[3rem] rounded-4xl font-medium text-white">Search</button></div>
+      </div>
+      <div class="bg-amber-200 flex justify-center col-span-2">
+        <div></div>
+        <img class="m-[1rem] rounded-3xl h-full" src="/public/banner-image.jpg" alt="">
+        <div></div>
+      </div>
+    </section>
     </header>
+    <main>
+      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Provident, error qui at tempora est sequi. Dolor qui omnis nulla possimus eveniet reprehenderit quos enim deleniti! Veniam pariatur tempora tempore natus.</p>
+    </main>
     </body>
 </html>
