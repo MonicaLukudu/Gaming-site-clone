@@ -8,9 +8,9 @@
     <link rel="stylesheet" href="/src/style.css">
   </head>
   <body>
-    <header class="bg-[url('/public/banner-bg.jpeg')] bg-cover bg-center h-[100vh]">
+    <header class="bg-[url('/public/banner-bg.jpeg')] bg-cover rounded-b-[9rem] bg-center h-[120vh]">
 
-      <nav class="flex items-center justify-between px-[3rem] py-[1rem] rounded-b-[2rem] ">
+      <nav class="flex items-center justify-between px-[3rem] py-[1rem] rounded-b-[2rem] sticky top-0 w-full bg-blue-600 ">
         <div>
           <img class="max-w-[8rem]" src="/public/logo.png" alt="logo">
         </div>
@@ -61,15 +61,38 @@
         </div> -->
         <div class="bg-amber-50 mt-[7rem] flex justify-between items-center pl-4 rounded-4xl w-[50%] text-gray-500">Type Something<button class="bg-red-400 py-[.8rem] px-[3rem] rounded-4xl font-medium text-white">Search</button></div>
       </div>
-      <div class="bg-amber-200 flex justify-center col-span-2">
-        <div></div>
+      <div class="flex justify-center col-span-2">
+        <div class="bg-blue-500 absolute right-[9%] top-[27%] px-4 py-[.2rem] font-bold text-white rounded-2xl text-2xl">$22</div>
         <img class="m-[1rem] rounded-3xl h-full" src="/public/banner-image.jpg" alt="">
-        <div></div>
+        <div class="bg-red-400 absolute bottom-[0rem] left-[62%] p-[2rem] h-[7rem] flex justify-center items-center font-bold text-white text-2xl rounded-[100%]">-40%</div>
       </div>
     </section>
+    <div class="grid grid-cols-4 gap-12 mx-[5rem] text-center mt-[6rem]">
+      <div class="flex flex-col items-center bg-white px-[6rem] py-[1.5rem] rounded-2xl shadow-2xl">
+        <div class="bg-blue-600 p-5 rounded-[100%]">
+          <img src="public/featured-01.png" alt="">
+        </div>
+        <h1 class="mt-4 font-bold">FREE STORAGE</h1>
+      </div>
+      <div class="flex flex-col items-center bg-white px-[6rem] py-[1.5rem] rounded-2xl shadow-2xl">
+        <div class="bg-blue-600 p-5 rounded-[100%]">
+          <img src="public/featured-02.png" alt="">
+        </div>
+        <h1 class="mt-4 font-bold">USER MORE</h1>
+      </div>
+      <div class="flex flex-col items-center bg-white px-[6rem] py-[1.5rem] rounded-2xl shadow-2xl">
+        <div class="bg-blue-600  p-5 rounded-[100%]">
+          <img src="public/featured-03.png" alt="">
+        </div>
+        <h1 class="mt-4 font-bold">REPLY READY</h1>
+      </div>
+      <div class="flex flex-col items-center bg-white px-[6rem] py-[1.5rem] rounded-2xl shadow-2xl">
+        <div class="bg-blue-600 p-5 rounded-[100%]">
+          <img src="public/featured-04.png" alt="">
+        </div>
+        <h1 class="mt-4 font-bold">EASY LAYOUT</h1>
+      </div>
+    </div>
     </header>
-    <main>
-      <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Provident, error qui at tempora est sequi. Dolor qui omnis nulla possimus eveniet reprehenderit quos enim deleniti! Veniam pariatur tempora tempore natus.</p>
-    </main>
     </body>
 </html>
